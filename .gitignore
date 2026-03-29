@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+
+.gocache/
+.gomodcache/
+
+go-todo
+*.exe
